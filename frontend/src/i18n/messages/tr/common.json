@@ -215,9 +215,9 @@
     "allAccounts": "Tüm Hesaplar",
     "allBut": "{names} hariç tümü"
   },
-  "passwordRequirements": "Şifre en az 12 karakter olmalı ve büyük harf, küçük harf, rakam ve özel karakter içermelidir.",
+  "passwordRequirements": "Şifre en az 8 karakter olmalı ve büyük harf, küçük harf, rakam ve özel karakter içermelidir.",
   "passwordValidation": {
-    "min": "Şifre en az 12 karakter olmalıdır",
+    "min": "Şifre en az 8 karakter olmalıdır",
     "max": "Şifre en fazla 100 karakter olabilir",
     "lowercase": "Küçük harf içermelidir",
     "uppercase": "Büyük harf içermelidir",

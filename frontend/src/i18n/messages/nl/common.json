@@ -215,9 +215,9 @@
     "allAccounts": "Alle rekeningen",
     "allBut": "Alles behalve {names}"
   },
-  "passwordRequirements": "Het wachtwoord moet minimaal 12 tekens bevatten en een hoofdletter, een kleine letter, een cijfer en een speciaal teken.",
+  "passwordRequirements": "Het wachtwoord moet minimaal 8 tekens bevatten en een hoofdletter, een kleine letter, een cijfer en een speciaal teken.",
   "passwordValidation": {
-    "min": "Wachtwoord moet minimaal 12 tekens lang zijn",
+    "min": "Wachtwoord moet minimaal 8 tekens lang zijn",
     "max": "Wachtwoord mag maximaal 100 tekens lang zijn",
     "lowercase": "Moet een kleine letter bevatten",
     "uppercase": "Moet een hoofdletter bevatten",

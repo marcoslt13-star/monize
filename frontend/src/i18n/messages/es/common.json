@@ -215,9 +215,9 @@
     "allAccounts": "Todas las cuentas",
     "allBut": "Todas excepto {names}"
   },
-  "passwordRequirements": "La contraseña debe tener al menos 12 caracteres e incluir una letra mayúscula, una minúscula, un número y un carácter especial.",
+  "passwordRequirements": "La contraseña debe tener al menos 8 caracteres e incluir una letra mayúscula, una minúscula, un número y un carácter especial.",
   "passwordValidation": {
-    "min": "La contraseña debe tener al menos 12 caracteres",
+    "min": "La contraseña debe tener al menos 8 caracteres",
     "max": "La contraseña no puede superar los 100 caracteres",
     "lowercase": "Debe contener una letra minúscula",
     "uppercase": "Debe contener una letra mayúscula",

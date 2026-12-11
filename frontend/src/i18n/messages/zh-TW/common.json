@@ -215,9 +215,9 @@
     "allAccounts": "所有科目",
     "allBut": "除 {names} 外全部"
   },
-  "passwordRequirements": "密碼必須至少 12 個字元，並包含大寫字母、小寫字母、數字及特殊字元。",
+  "passwordRequirements": "密碼必須至少 8 個字元，並包含大寫字母、小寫字母、數字及特殊字元。",
   "passwordValidation": {
-    "min": "密碼必須至少 12 個字元",
+    "min": "密碼必須至少 8 個字元",
     "max": "密碼不得超過 100 個字元",
     "lowercase": "必須包含小寫字母",
     "uppercase": "必須包含大寫字母",

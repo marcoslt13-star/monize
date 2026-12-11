@@ -18,10 +18,10 @@ export class RegisterDto {
   @ApiProperty({
     example: "SecurePassword123!",
     description:
-      "Must be 12+ chars with uppercase, lowercase, number, and special character",
+      "Must be 8+ chars with uppercase, lowercase, number, and special character",
   })
   @IsString()
-  @MinLength(12)
+  @MinLength(8)
   @MaxLength(100)
   @Matches(/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d\s])/, {
     message:

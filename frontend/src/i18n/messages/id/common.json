@@ -215,9 +215,9 @@
     "allAccounts": "Semua Akun",
     "allBut": "Semua kecuali {names}"
   },
-  "passwordRequirements": "Kata sandi harus minimal 12 karakter dan mengandung huruf besar, huruf kecil, angka, dan karakter khusus.",
+  "passwordRequirements": "Kata sandi harus minimal 8 karakter dan mengandung huruf besar, huruf kecil, angka, dan karakter khusus.",
   "passwordValidation": {
-    "min": "Kata sandi harus minimal 12 karakter",
+    "min": "Kata sandi harus minimal 8 karakter",
     "max": "Kata sandi maksimal 100 karakter",
     "lowercase": "Harus mengandung huruf kecil",
     "uppercase": "Harus mengandung huruf besar",

@@ -215,9 +215,9 @@
     "allAccounts": "Wszystkie konta",
     "allBut": "Wszystkie oprócz: {names}"
   },
-  "passwordRequirements": "Hasło musi mieć co najmniej 12 znaków oraz zawierać wielką literę, małą literę, cyfrę i znak specjalny.",
+  "passwordRequirements": "Hasło musi mieć co najmniej 8 znaków oraz zawierać wielką literę, małą literę, cyfrę i znak specjalny.",
   "passwordValidation": {
-    "min": "Hasło musi mieć co najmniej 12 znaków",
+    "min": "Hasło musi mieć co najmniej 8 znaków",
     "max": "Hasło może mieć maksymalnie 100 znaków",
     "lowercase": "Musi zawierać małą literę",
     "uppercase": "Musi zawierać wielką literę",

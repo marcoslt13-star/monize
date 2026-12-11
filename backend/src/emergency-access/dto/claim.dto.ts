@@ -16,7 +16,7 @@ export class ClaimCompleteDto {
   // Mirrors the password rules used by the rest of the auth surface.
   // The backend additionally checks against the breached-password service.
   @IsString()
-  @MinLength(12)
+  @MinLength(8)
   @MaxLength(128)
   newPassword: string;
 }
