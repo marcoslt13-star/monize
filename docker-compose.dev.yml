@@ -15,7 +15,6 @@ services:
       # by the 16 image stays untouched in `postgres_data` instead of sitting
       # beside a fresh 18 cluster (`docker volume rm` it once nothing is needed).
       - postgres_data_18:/var/lib/postgresql
-      - ./database/migrations:/docker-entrypoint-initdb.d:ro
     ports:
       - "127.0.0.1:5432:5432"
     networks:
@@ -40,6 +39,7 @@ services:
     environment:
       NODE_ENV: ${NODE_ENV:-development}
       PORT: ${BACKEND_PORT:-3000}
+      NODE_OPTIONS: --max-old-space-size=4096
       DATABASE_HOST: postgres
       DATABASE_PORT: 5432
       DATABASE_NAME: ${POSTGRES_DB:-monize}
